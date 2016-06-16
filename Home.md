@@ -1,1 +1,1 @@
-Welcome to the agiletourvienna.github.io wiki!
+Welcome to the Agile Tour Vienna wiki
