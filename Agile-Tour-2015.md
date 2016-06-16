@@ -10,16 +10,16 @@
 
 #Slides
 
-* Thomas Mantsch ["Agile Testing at a Glance"](https://goo.gl/EOvLdi)
+* Thomas Mantsch: ["Agile Testing at a Glance"](https://goo.gl/EOvLdi)
 * Claudia Oster: ["UX Toolkit für Product Owner"](http://de.slideshare.net/claudiaoster/ux-toolkit-fr-product-owner)
 * Christian Hassa: ["Impact Map your project"](http://www.slideshare.net/chassa/impact-map-your-project)
 * Veronika Kotrba, Ralph Miarka: ["Das E.R.F.O.L.G.s Modell ..."](http://www.sinnvoll-fuehren.com/wp-content/uploads/2015/11/kotrba-miarka-ATV15-144dpi.pdf)
-* Gaspar Nagy ["Given/When/Then-ready sprint planning"](https://www.slideshare.net/gasparnagy/givenwhenthenready-sprint-planning-agile-tour-vienna-2015)
-* Dan North Keynote ["Business Mapping"](https://speakerdeck.com/tastapod/business-mapping)
+* Gaspar Nagy: ["Given/When/Then-ready sprint planning"](https://www.slideshare.net/gasparnagy/givenwhenthenready-sprint-planning-agile-tour-vienna-2015)
+* Dan North Keynote: ["Business Mapping"](https://speakerdeck.com/tastapod/business-mapping)
 
 #Slides per request
-* Alexandra Maria MARC: "On Wednsday We Switch to Scrum": please request by mail AlexandraMaria.MARC@frequentis.com
-* Richard Brenner, Lukas Feiler: "Agile Verträge": please request by mail Richard.Brenner@zuehlke.com
-* Dan Mircea Suciu: "Being rigid in Agile", please request by mail dan.suciu@3pillarglobal.com
-* Hubert Herzog: "Projekt Governance", please request by mail hubert.herzog@rbinternational.com
-* Thomas Pieber, "Dynamische Rollen für Releaseprozesse im agilen Umfeld", please request by mail thomas.pieber@infonova.com
+* Alexandra Maria MARC: "On Wednsday We Switch to Scrum" - AlexandraMaria.MARC@frequentis.com
+* Richard Brenner, Lukas Feiler: "Agile Verträge" - Richard.Brenner@zuehlke.com
+* Dan Mircea Suciu: "Being rigid in Agile" - dan.suciu@3pillarglobal.com
+* Hubert Herzog: "Projekt Governance" - hubert.herzog@rbinternational.com
+* Thomas Pieber, "Dynamische Rollen für Releaseprozesse im agilen Umfeld" - thomas.pieber@infonova.com
