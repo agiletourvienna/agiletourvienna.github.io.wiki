@@ -7,6 +7,8 @@
 * Gojko Adzic: ["Test automation without a headache: Five key patterns"](https://vimeo.com/146987369)  
 * Keynote Dan North: ["Scaling Agile Delivery: Turning the lights on"](https://vimeo.com/147008712)  
 * Jeff Patton: ["Letting go of Agile: Where agile thinking steers us wrong"](https://vimeo.com/147008711)  
+* Veronika Kotrba & Ralph Miarka: ["Das E.R.F.O.L.G.s-Modell für Teamentwicklung"](https://vimeo.com/150647550)
+* Thomas Mantsch: ["Agile Testing At A Glance"](https://vimeo.com/150646287)
 
 #Slides
 
