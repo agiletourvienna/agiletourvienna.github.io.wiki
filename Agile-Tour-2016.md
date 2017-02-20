@@ -7,7 +7,7 @@
 * Luke Hohmann: ["Awesome Superproblems"](https://vimeo.com/195422669)  
 * David Evans: ["The Pillars of Agile Testing"](https://vimeo.com/195782469)  
 * Klaus Leopold: ["Team-Optimierung führt zu schlechtem Unternehmens-Output"](https://vimeo.com/195915939)  
-* Alexander Krause: ["Lean Scrumban-Thinking in der Praxis"](https://vimeo.com/195915939)  
+* Alexander Krause: ["Lean Scrumban-Thinking in der Praxis"](https://vimeo.com/196421746)  
 * Gojko Adzic and Christian Hassa: ["Impact Mapping with Innovation Games™"](https://vimeo.com/196424278)
 * Rickard Jones and Christoforos Nikitas: ["Large Scale Agile Transformations (In IB): Lessons Learned"](https://vimeo.com/196583982)
 
