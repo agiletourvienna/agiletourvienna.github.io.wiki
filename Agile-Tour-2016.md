@@ -1,7 +1,7 @@
-#Agenda
+# Agenda
 [Agenda of Agile Tour 2016](https://github.com/agiletourvienna/agiletourvienna.github.io/raw/master/_wikidata/agenda2016.pdf)
 
-#Videos
+# Videos
 
 * Joakim Sundén: ["Tribes, Squads, Chapters, & Guilds: Agile at Scale at Spotify"](https://vimeo.com/195431759)
 * Luke Hohmann: ["Awesome Superproblems"](https://vimeo.com/195422669)  
@@ -11,7 +11,7 @@
 * Gojko Adzic and Christian Hassa: ["Impact Mapping with Innovation Games™"](https://vimeo.com/196424278)
 * Rickard Jones and Christoforos Nikitas: ["Large Scale Agile Transformations (In IB): Lessons Learned"](https://vimeo.com/196583982)
 
-#Slides
+# Slides
 
 * Alexander Krause: ["Lean Scrumban-Thinking in der Praxis"](https://github.com/agiletourvienna/agiletourvienna.github.io/raw/master/_wikidata/slides/2016/alexander_krause_lean_scrumban_thinking_in_der_praxis.pdf)
 * Andreas Scharf: ["Bugfixing Level III"](https://github.com/agiletourvienna/agiletourvienna.github.io/raw/master/_wikidata/slides/2016/andreas_scharf_bugfixing_level_III.pdf)
