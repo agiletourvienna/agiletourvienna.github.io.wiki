@@ -9,6 +9,6 @@
 
 # Instructions 
 
-[Create a Proposal](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Create-a-Proposal)  
+[Submit a Proposal](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Submit-a-Proposal)  
 [Review Proposals](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2011)  
 [Respond to Review](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2011)  
