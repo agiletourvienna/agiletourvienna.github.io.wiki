@@ -1,6 +1,6 @@
 # Start over
 We are using Easychair to handle the Call-for-Proposal process.  
-Therefore the process starts by navigating to [easychair.org/conferences/?conf=atvie17](https://www.easychair.org/conferences/?conf=atvie17).
+Therefore, the process starts by navigating to [easychair.org/conferences/?conf=atvie17](https://www.easychair.org/conferences/?conf=atvie17).
 
 # Login or Register
 First of all you have to create a new account or login with an existing one. 
