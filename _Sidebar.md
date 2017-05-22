@@ -6,3 +6,9 @@
 [Agile Tour 2014](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2014)  
 [Agile Tour 2015](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2015)  
 [Agile Tour 2016](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2016)  
+
+# Instructions 
+
+[Create Proposal](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2011)  
+[Review Proposals](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2011)  
+[Respond to Review](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2011)  
