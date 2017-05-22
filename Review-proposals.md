@@ -1,6 +1,6 @@
 # Register for reviewing proposals 
 
-If you are speaker or atendee of this year's Agile Tour Vienna, we provide you a possibility to take part in decision-making of the final program. Just register via: 
+If you are speaker or attendee of this year's Agile Tour Vienna, we provide you a possibility to take part in decision-making of the final program. Just register via: 
 
 [bit.ly/atvie17reviewproposals](http://bit.ly/atvie17reviewproposals)
 
