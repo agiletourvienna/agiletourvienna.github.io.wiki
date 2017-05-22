@@ -10,4 +10,4 @@
 # Instructions 
 
 [Submit a Proposal](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Submit-a-Proposal)  
-[Review Proposals](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2011)  
+[Review Proposals](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Review-Proposals)  
