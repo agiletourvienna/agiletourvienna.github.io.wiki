@@ -1,4 +1,4 @@
-# Start over
+# Get started
 We are using Easychair to handle the Call-for-Proposal process.  
 Therefore, the process starts by navigating to [easychair.org/conferences/?conf=atvie17](https://www.easychair.org/conferences/?conf=atvie17).
 
@@ -21,7 +21,7 @@ Further information on the details of the proposal can be found on the website.
 
 # Respond to reviews
 
-When the review period ends, you will receive an email will all the feedback to your proposal. 
+When the review period ends, you will receive an email with all the feedback to your proposal. 
 After successfully logging in at [easychair.org/conferences/?conf=atvie17](https://www.easychair.org/conferences/?conf=atvie17), you can respond to these reviews. 
 
 Click on your role as author.
