@@ -19,6 +19,18 @@ You are forwarded to a from, into which all necessary details about the submissi
 Take your time, and fill out all required information carefully. 
 Further information on the details of the proposal can be found on the website.
 
+# Respond to reviews
+
+When the review period ends, you will receive an email will all the feedback to your proposal. 
+After successfully logging in at [easychair.org/conferences/?conf=atvie17](https://www.easychair.org/conferences/?conf=atvie17), you can respond to the reviews. 
+
+Click on your role as author.
+
+![Easychair Select Role](https://github.com/agiletourvienna/agiletourvienna.github.io/blob/master/_wikidata/instructions/selectRole.png?raw=true)
+
+Select your proposal and you will be able to enter your response.
+
+![Easychair Select Role](https://github.com/agiletourvienna/agiletourvienna.github.io/blob/master/_wikidata/instructions/selectProposal.png?raw=true)
 
 
 
