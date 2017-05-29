@@ -1,28 +1,26 @@
 # Register for reviewing proposals 
 
-If you are speaker or attendee of this year's Agile Tour Vienna, we provide you a possibility to take part in decision-making of the final program. Just register via: 
+If you are attending this year's Agile Tour Vienna (including as a speaker), you can play a part in deciding which sessions should make it onto the final program. To participate, register an account at [bit.ly/atvie17reviewproposals](http://bit.ly/atvie17reviewproposals)
 
-[bit.ly/atvie17reviewproposals](http://bit.ly/atvie17reviewproposals)
+Once you have been accepted onto the review board, you will be able to give feedback on the proposals that have been submitted. Please consider that this process is not automatic, and it can thus take a few days until you receive an answer.
 
-After acceptance you will be able to provide feedback to speaker proposals. Please consider, that this process needs some manual steps, thus it can take a few days until you will receive an answer.
+# Use Easychair to add reviews
 
-# Use easychair to create reviews
+Once you have received your acceptance email, visit [easychair.org/conferences/?conf=atvie17](https://easychair.org/conferences/?conf=atvie17) and log in or create an account, with the __same email address__ you used to register. 
 
-After you received your acceptance email, head over to [easychair.org/conferences/?conf=atvie17](https://easychair.org/conferences/?conf=atvie17) and login or create an account, with the __same email address__ you used for registration. 
-
-1. Login to easychair ([easychair.org/conferences/?conf=atvie17](https://easychair.org/conferences/?conf=atvie17)): 
+1. Log in to Easychair ([easychair.org/conferences/?conf=atvie17](https://easychair.org/conferences/?conf=atvie17)): 
 
    ![Easychair Login](https://github.com/agiletourvienna/agiletourvienna.github.io/blob/master/_wikidata/instructions/loginpc.png?raw=true)
 
-2. After login, select your role as program committee member: 
+1. Select your role as a program committee member: 
 
    ![Select Role](https://github.com/agiletourvienna/agiletourvienna.github.io/blob/master/_wikidata/instructions/selectpcrole.png?raw=true) 
 
-3. In menu-bar navigate to all proposals: 
+1. Select **Reviews | All papers** from the menu: 
 
    ![Show all proposals](https://github.com/agiletourvienna/agiletourvienna.github.io/blob/master/_wikidata/instructions/showallproposals.png?raw=true) 
 
-4. Add reviews to proposals:
+4. Click on the plus icon next to a submission to add a review:
 
    ![Add reviews to proposals](https://github.com/agiletourvienna/agiletourvienna.github.io/blob/master/_wikidata/instructions/addreview.png?raw=true) 
 
