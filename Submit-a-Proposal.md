@@ -17,12 +17,11 @@ After successfully logging in, you will be able to create a new proposal by foll
 
 You are forwarded to a from, into which all necessary details about the submission have to be entered.
 Take your time, and fill out all required information carefully. 
-Further information on the details of the proposal can be found on the website.
 
 # Respond to reviews
 
 When the review period ends, you will receive an email with all the feedback to your proposal. 
-After successfully logging in at [easychair.org/conferences/?conf=atvie17](https://www.easychair.org/conferences/?conf=atvie17), you can respond to these reviews. 
+After successfully logging in at [easychair.org/conferences/?conf=atvie17](https://www.easychair.org/conferences/?conf=atvie17), you can respond to these reviews. This response will be considered during the final decision whether your session should be selected over a different one.
 
 Click on your role as author.
 
