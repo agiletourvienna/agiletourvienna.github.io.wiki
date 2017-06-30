@@ -11,3 +11,7 @@
 
 [Submit a Proposal](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Submit-a-Proposal)  
 [Review Proposals](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Review-Proposals)  
+
+# Sponsoring
+
+[Become a Sponsor]{#}
