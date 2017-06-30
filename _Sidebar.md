@@ -14,4 +14,4 @@
 
 # Sponsoring
 
-[Become a Sponsor]{#}
+[Become a Partner](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Become-a-Partner)
