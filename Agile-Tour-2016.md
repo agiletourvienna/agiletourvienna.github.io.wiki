@@ -13,6 +13,6 @@
 
 # Slides
 
-_We cannot publish all slides due to legal restrictions. Feel free to contact us via info@agiletourvienna.at_.
+_We cannot publish all slides due to legal restrictions, but feel free to contact us via info@agiletourvienna.at_.
 
 * David Evans: ["The Pillars of Agile Testing"](https://prezi.com/utoi4r29wudl/the-pillars-of-agile-testing/)
