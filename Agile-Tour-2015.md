@@ -12,6 +12,8 @@
 
 # Slides
 
+_We cannot publish all slides due to legal restrictions, but feel free to contact us via info@agiletourvienna.at._
+
 * Thomas Mantsch: ["Agile Testing at a Glance"](https://goo.gl/EOvLdi)
 * Claudia Oster: ["UX Toolkit für Product Owner"](http://de.slideshare.net/claudiaoster/ux-toolkit-fr-product-owner)
 * Christian Hassa: ["Impact Map your project"](http://www.slideshare.net/chassa/impact-map-your-project)
