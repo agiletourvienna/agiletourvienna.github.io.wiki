@@ -1,5 +1,7 @@
 # Slides
- 
+
+_We cannot publish all slides due to legal restrictions, but feel free to contact us via info@agiletourvienna.at._
+
 * Sven Schweiger & Mike Leber: [Warm-up: Agility? What for? And how?](http://www.cssteam.at/Team/News/NewsItems/Agile-Tour-2014-Warm-up)
 * Andrea Provaglio: [The Expectation](http://www.slideshare.net/provaglio/the-expectation)
 * Thomas Mantsch: [Agile and Lean – The real life](http://www.slideshare.net/tomMantsch/agile-and-lean-the-real-life)
