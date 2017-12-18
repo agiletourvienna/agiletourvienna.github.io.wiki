@@ -9,6 +9,7 @@
 * Guðfinnur Sveinsson: ["Learnings from an agile coach and how to coach executive teams"](https://vimeo.com/album/4897573/video/247766769)
 * Harry Harrold and Rupert Redington: ["A new “ad-hoc” manifesto"](https://vimeo.com/album/4897573/video/247308385)
 * Joseph Pelrine and Jasmine Zahno: ["On psychological safety, intelligent teams.."](https://vimeo.com/album/4897573/video/247307155)
+* Tanja Baricic-Böhm: ["Scaled Agile @ Rewe - Planung mit mehreren Kunden und Produkten"](https://vimeo.com/album/4897573/video/247770446)
 
 # Slides
 
