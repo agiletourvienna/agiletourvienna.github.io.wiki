@@ -24,3 +24,6 @@ _We cannot publish all slides due to legal restrictions, but feel free to contac
 * Paolo D'Incau ["From zero to continuous delivery"](https://github.com/pdincau/hello-atv)
 * Robert Prosenc ["Alle kochen nur mit Wasser - Theorie und Wirklichkeit für kleine Teams mit großen Projekten"](https://de.slideshare.net/RobertProsenc1/agile-tour-vienna-2017-alle-kochen-nur-mit-wasser )
 * Tanja Baricic-Böhm ["Scaled Agile @ Rewe - Planung mit mehreren Kunden und Produkten"](https://de.slideshare.net/TanjaBaricicBhm/scaled-agile-rewe-planung-mit-mehreren-kunden-und-produkten)
+
+# Slides per request
+* Andreas Mitter: "Agile zum Fixpreis – ein Ding der Unmöglichkeit?" - andreas.mitter@bearingpoint.com
