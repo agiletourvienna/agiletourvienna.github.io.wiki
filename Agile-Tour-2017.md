@@ -21,6 +21,7 @@ _We cannot publish all slides due to legal restrictions, but feel free to contac
 * Gojko Adzic: ["Painless visual testing"](https://www.slideshare.net/gojkoadzic/painless-visual-testing )
 * Guðfinnur Sveinsson: ["Learnings from an agile coach and how to coach executive teams"](https://de.slideshare.net/GufinnurSveinsson/learnings-from-an-agile-coach-and-how-to-coach-executive-teams)
 * Martin Putz: ["Metrics we can gain from our (Kanban) system and what we can learn from it…"](https://de.slideshare.net/secret/LH7yRBz4ITzRBk)
+* Maximilian Hantsch-Köller: ["Assess your agility! Raising the level of agility across an organisation"](https://www.slideshare.net/mahako/assess-your-agility-agile-tour-vienna-2017/)
 * Paolo D'Incau ["From zero to continuous delivery"](https://github.com/pdincau/hello-atv)
 * Robert Prosenc ["Alle kochen nur mit Wasser - Theorie und Wirklichkeit für kleine Teams mit großen Projekten"](https://de.slideshare.net/RobertProsenc1/agile-tour-vienna-2017-alle-kochen-nur-mit-wasser )
 * Tanja Baricic-Böhm ["Scaled Agile @ Rewe - Planung mit mehreren Kunden und Produkten"](https://de.slideshare.net/TanjaBaricicBhm/scaled-agile-rewe-planung-mit-mehreren-kunden-und-produkten)
