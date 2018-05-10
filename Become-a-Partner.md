@@ -2,10 +2,9 @@ Benefits | Gold-Sponsor | Silver-Sponsor
 | --- | --- | ---
 Kurze Vorstellung bei der Konferenzeröffnung | ✓ | ✓
 Messestand | ✓ | ✓
-Anzahl Tickets für die Konferenz | 2 Tickets | 1 Ticket
+Anzahl Tickets für die Konferenz | 3 Tickets | 2 Ticket
 Erwähnung im Newsletter mit Logo | ✓ | ✓
 Logo & Link auf der Webseite | ✓ | ✓
-Selbstorganisierte Gespräche mit Teilnehmern führen | ✓ | ✓
 Exklusives Board für Jobpostings | ✓ |  
 Banneraufstellung auf der Bühne | ✓ |  
 Exklusive Firmen-Präsentation im Newsletter (einmalig) | ✓ |  
