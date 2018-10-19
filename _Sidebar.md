@@ -6,8 +6,8 @@
 [Agile Tour 2014](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2014)  
 [Agile Tour 2015](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2015)  
 [Agile Tour 2016](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2016)  
-[Agile Tour 2017](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2017)
-[Agile Tour 2018](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2018)  
+[Agile Tour 2017](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2017)   
+[Agile Tour 2018](https://github.com/agiletourvienna/agiletourvienna.github.io/wiki/Agile-Tour-2018)        
 
 # Instructions 
 
