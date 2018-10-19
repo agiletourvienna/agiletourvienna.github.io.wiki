@@ -6,7 +6,7 @@
 
 * J.B. Rainsberger: ["The Selfish Team Player"](https://vimeo.com/295977600)
 * Kevlin Henney: ["Agility &ne; Speed"](https://vimeo.com/294925415)
-* Rober Finan: ["Full metal agile"](https://vimeo.com/295001413)
+* Robert Finan: ["Full metal agile"](https://vimeo.com/295001413)
 * Marcus Hammarberg: ["The Bungsu Story - an inspirational story"](https://vimeo.com/294914560)
 * Christian Hattinger: ["Nobody said it's easy: making the transition from a Startup to an established agile company"](https://vimeo.com/295992507)
 
