@@ -10,7 +10,7 @@
 * Marcus Hammarberg: ["The Bungsu Story - an inspirational story"](https://vimeo.com/294914560)
 * Karin Haberleithner: ["Hierachie, Kreise oder doch Agil?"](https://vimeo.com/296800727)
 * Gojko Adzic: ["Max Impact - Min Effort"](https://vimeo.com/296798980)
-* Artur Margonari ["The power of check-ins, energizers and icebreakers"](https://vimeo.com/296802161)
+* Artur Margonari: ["The power of check-ins, energizers and icebreakers"](https://vimeo.com/296802161)
 * Christian Hattinger: ["Nobody said it's easy: making the transition from a Startup to an established agile company"](https://vimeo.com/295992507)
 
 # Slides
