@@ -8,6 +8,9 @@
 * Kevlin Henney: ["Agility &ne; Speed"](https://vimeo.com/294925415)
 * Robert Finan: ["Full metal agile"](https://vimeo.com/295001413)
 * Marcus Hammarberg: ["The Bungsu Story - an inspirational story"](https://vimeo.com/294914560)
+* Karin Haberleithner: ["Hierachie, Kreise oder doch Agil?"](https://vimeo.com/296800727)
+* Gojko Adzic: ["Max Impact - Min Effort"](https://vimeo.com/296798980)
+* Artur Margonari ["The power of check-ins, energizers and icebreakers"](https://vimeo.com/296802161)
 * Christian Hattinger: ["Nobody said it's easy: making the transition from a Startup to an established agile company"](https://vimeo.com/295992507)
 
 # Slides
@@ -19,6 +22,7 @@ _We cannot publish all slides due to legal restrictions, but feel free to contac
 * Karin Haberleithner: ["Hierachie, Kreise oder doch Agil?"](https://www.slideshare.net/KarinHaberleithnerMS/agile-tour-karin-haberleithner)
 * Christian Hattinger: ["Nobody said it's easy: making the transition from a Startup to an established agile company"](https://de.slideshare.net/ChristianHattinger/nobody-said-its-easy-making-the-transition-from-a-startup-to-an-established-agile-company)
 * David Evans: ["Telling better stories"](http://prezi.com/jwgl8xo-h21h/)
+* David Leitner: ["Micro frontends - a strive for fully verticalized systems"](https://speakerdeck.com/duffleit/micro-frontends-a-strive-for-fully-verticalized-systems)
 * Dominik Dopplinger: ["Formen technischer Schuld und wie man sie adressiert"](https://www.slideshare.net/dominikdopplinger/formen-technischer-schuld-und-wie-man-sie-adressiert )
 * Thomas Pieber: ["Umgang mit hohen Unsicherheiten bei der Plannung und Umsetzung von Projekten"](https://prezi.com/view/WlfcOYAL6fRLcAsJQgBp/ )
 * Kevlin Henney: ["Agility &ne; Speed"](https://www.slideshare.net/Kevlin/agility-speed )
