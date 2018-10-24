@@ -28,6 +28,7 @@ _We cannot publish all slides due to legal restrictions, but feel free to contac
 * Kevlin Henney: ["Agility &ne; Speed"](https://www.slideshare.net/Kevlin/agility-speed )
 * Marcus Hammarberg: ["The Bungsu Story - an inspirational story"](https://www.slideshare.net/marcusoftnet/salvation-the-bungsu-story-power-practices-agile-tour-vienna-2018)
 * J.B. Rainsberger: ["The Selfish Team Player"](https://www.slideshare.net/jbrains/the-selfish-team-player-agile-tour-vienna-2018 )
+* Robert Finan: ["Full metal agile"](https://de.slideshare.net/RobertFinan1/full-metal-agile-agile-tour-vienna-2018)
 * Laura Fitzgerald: ["The n Stages of the Agile Apprentice"](https://www.slideshare.net/secret/IF2F8FAh6u9KgJ )
 * Rene Pachernegg: ["Hinfallen, Aufstehen, Krone Richten, Weitermachen"](https://www.slideshare.net/renepachernegg1/hinfallen-aufstehen-krone-richten-weitermachen-118651071 )
 * Dmitry Lebedev: ["Handle with Care. Things to consider before you scale"](https://www.slideshare.net/lebedevdmitry/handle-with-care-agile-tour-vienna-2018 )
