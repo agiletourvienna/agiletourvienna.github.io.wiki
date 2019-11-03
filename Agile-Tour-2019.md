@@ -28,7 +28,6 @@ _We cannot publish all slides due to legal restrictions, but feel free to contac
 * Philipp Fürdauer: [""RBI Adaptive Organisation" als Erfolgsmodell im Zeitalter des digitalen Darwinismus?"](https://www.slideshare.net/PhilippFrdauer/rbi-adaptive-organisation-philipp-fuerdauer?qid=e87224e4-e136-4c5c-90b4-6cd882d93e14&v=&b=&from_search=1)
 * Ralph Miarka und Veronika Kotrba: ["Wissenschaftlich belegt: Wohlfühl-Chefs führen erfolgreicher!"](https://cloud.sinnvoll-fuehren.com/index.php/s/PA8HRR7GB3HAJAo)
 * Richard Brenner: ["Enable local decision making with clarity of roles and clear boundaries"](https://speakerdeck.com/ri5b6/enable-local-decision-making-with-clarity-of-roles-and-clear-boundaries)
-* Zvonimir Durcevic: ["Perspectives at Help"](https://www.slideshare.net/ZvonimirDurcevic/perspectives-at-help)
 * Stephanie Gasche: ["Ein Lean Start-Up für Flüchtlinge oder Wie die Anwendung agiler Methoden den Non-Profit Sektor bereichern kann"](https://de.slideshare.net/StephanieGasche/lean-start-up-for-refugees)
-
+* Zvonimir Durcevic: ["Perspectives at Help"](https://www.slideshare.net/ZvonimirDurcevic/perspectives-at-help)
 
