@@ -16,6 +16,7 @@
 _We cannot publish all slides due to legal restrictions, but feel free to contact us via info@agiletourvienna.at_.
 
 * Arjan De Jong: ["Sei mutig und stark, und fürchte dich nicht: Survival Guide für Scrum Masters"](https://www.slideshare.net/ArjanDeJong17/sei-mutig-und-stark-und-frchte-dich-nicht-agile-tour-vienna-2019-180001939)
+* Artur Margonari: ["Boost Your Team's Productivity with a Powerful Visual Management"](https://www.slideshare.net/secret/HesjpOkZDCNPdP)
 * David Leitner: ["Cultivating Architecture in an Agile World"](https://speakerdeck.com/squersolutions/cultivating-architecture-in-an-agile-world)
 * Dominik Dopplinger: ["Persönliches Wachstum fördern... in agil!"](https://www.slideshare.net/dominikdopplinger/persnliches-wachstum-frdern-in-agil)
 * Dominique Lechner & Sabina Lammert: ["Reviewlution: Die Entwicklung von einer One-ManShow zum Review als Teamevent"](https://www.slideshare.net/secret/r73ZQTAWV2uJ9M)
