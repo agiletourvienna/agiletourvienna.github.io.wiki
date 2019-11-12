@@ -15,8 +15,10 @@
 
 _We cannot publish all slides due to legal restrictions, but feel free to contact us via info@agiletourvienna.at_.
 
+* Alexandru Stan: ["How we combine Agile & Regulatory to ensure Patient Safety"](https://docs.google.com/presentation/d/1DsKKDJK4OqLwfRnPYRpSPA74kosQ8w_7wWq0EQoJQKE)
 * Arjan De Jong: ["Sei mutig und stark, und fürchte dich nicht: Survival Guide für Scrum Masters"](https://www.slideshare.net/ArjanDeJong17/sei-mutig-und-stark-und-frchte-dich-nicht-agile-tour-vienna-2019-180001939)
 * Artur Margonari: ["Boost Your Team's Productivity with a Powerful Visual Management"](https://www.slideshare.net/secret/HesjpOkZDCNPdP)
+* Benedikt Wörner & Katharina Warak: ["Schwarmintelligenz im Testing"](https://de.slideshare.net/BenediktWrner/schwarmintelligenz-im-testing)
 * David Leitner: ["Cultivating Architecture in an Agile World"](https://speakerdeck.com/squersolutions/cultivating-architecture-in-an-agile-world)
 * Dominik Dopplinger: ["Persönliches Wachstum fördern... in agil!"](https://www.slideshare.net/dominikdopplinger/persnliches-wachstum-frdern-in-agil)
 * Dominique Lechner & Sabina Lammert: ["Reviewlution: Die Entwicklung von einer One-ManShow zum Review als Teamevent"](https://www.slideshare.net/secret/r73ZQTAWV2uJ9M)
@@ -33,5 +35,6 @@ _We cannot publish all slides due to legal restrictions, but feel free to contac
 * Ralph Miarka und Veronika Kotrba: ["Wissenschaftlich belegt: Wohlfühl-Chefs führen erfolgreicher!"](https://cloud.sinnvoll-fuehren.com/index.php/s/PA8HRR7GB3HAJAo)
 * Richard Brenner: ["Enable local decision making with clarity of roles and clear boundaries"](https://speakerdeck.com/ri5b6/enable-local-decision-making-with-clarity-of-roles-and-clear-boundaries)
 * Stephanie Gasche: ["Ein Lean Start-Up für Flüchtlinge oder Wie die Anwendung agiler Methoden den Non-Profit Sektor bereichern kann"](https://de.slideshare.net/StephanieGasche/lean-start-up-for-refugees)
+* Vispi Shroff & Torsten Hansen: ["Personal Agility and Experiments with Brewing Beer and Building Garden Offices"](https://docs.google.com/presentation/d/1Xpe3YpON2faDBPeL1TKuBjDBRVWF1diWRb8wnuaJ790)
 * Zvonimir Durcevic: ["Perspectives at Help"](https://www.slideshare.net/ZvonimirDurcevic/perspectives-at-help)
 
