@@ -7,8 +7,10 @@
 * David Leitner: ["Cultivating Architecture in an Agile World"](https://vimeo.com/362797919)
 * Gojko Adzic: ["Descaling Agile"](https://vimeo.com/364272199)
 * Jenni Jepsen: ["Intent-Based Leadership"](https://vimeo.com/364270591)
+* Marcus Hammarberg: ["How agile principles saved a hospital - the inside story"](https://vimeo.com/371851880)
 * Melanie Roggisch: ["The new way of learning"](https://vimeo.com/364290583)
 * Paul Rohorzka: ["How Test Automation Helped us to Reverse Engineer, Learn and Rewrite a Weird System"](https://vimeo.com/362797634)
+* Thomas Pieber: ["Agile Family – Wie agile Werte und Methoden das Familienleben verbessern können."](https://vimeo.com/371851347)
 
 
 # Slides
