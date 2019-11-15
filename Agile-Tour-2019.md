@@ -29,6 +29,7 @@ _We cannot publish all slides due to legal restrictions, but feel free to contac
 * Gopinath Langote: ["Confidently Releasing Microservices with Consumer Driven Contract Testing"](https://speakerdeck.com/gopinathlangote/confidently-releasing-microservices-with-consumer-driven-contract-testing)
 * Jenni Jepsen: ["Intent-Based Leadership"](https://www.slideshare.net/OleJepsen/ibl-keynote-agiletourvienna-20sep2019)
 * Marcus Hammarberg: ["How agile principles saved a hospital - the inside story"](https://www.dropbox.com/s/tzl93c4zp8nv8tc/HowKanbanSavedAHospitalInIndoneisa_AgileTourVienna19.pdf?dl=0)
+* Marta Ciesielska: ["To be or not to be a technical PM"](https://www.slideshare.net/secret/JspBdvP6PIGHSJ)
 * Martin Schimak: ["Storystorming"](https://speakerdeck.com/martinschimak/storystorming-agile-tour-vienna-2019)
 * Melanie Roggisch: ["The new way of learning"](https://www.slideshare.net/secret/to12gDlaaFlCUU)
 * Philipp Fürdauer: ["RBI Adaptive Organisation" als Erfolgsmodell im Zeitalter des digitalen Darwinismus?"](https://www.slideshare.net/PhilippFrdauer/rbi-adaptive-organisation-philipp-fuerdauer?qid=e87224e4-e136-4c5c-90b4-6cd882d93e14&v=&b=&from_search=1)
