@@ -9,7 +9,6 @@
 * Annemarie Schallhart: ["Evolutionäre Unternehmensentwicklung: Covid-Erfahrungen nutzen"](https://www.youtube.com/watch?v=d4z8QPKNDLM&list=PLD66O9c18M9PGsjvZIh1qM6kaFlcgQ75F&index=3)
 * Peter Klimek: ["Komplexität managen: Von der Pandemie zu Organisationen"](https://www.youtube.com/watch?v=d4z8QPKNDLM&list=PLD66O9c18M9PGsjvZIh1qM6kaFlcgQ75F&index=4)
 * Alexis Monville: ["How to scale leadership for all"](https://www.youtube.com/watch?v=d4z8QPKNDLM&list=PLD66O9c18M9PGsjvZIh1qM6kaFlcgQ75F&index=5)
-(https://www.youtube.com/watch?v=t-dfX4ugM4k&list=PLD66O9c18M9PGsjvZIh1qM6kaFlcgQ75F&index=6)
 * Gojko Adzic: ["Testing in production"](https://www.youtube.com/watch?v=t-dfX4ugM4k&list=PLD66O9c18M9PGsjvZIh1qM6kaFlcgQ75F&index=6)
 * Klaus Leopold: ["Flight Levels – Der fehlende Link zur Business Agilität"](https://www.youtube.com/watch?v=t-dfX4ugM4k&list=PLD66O9c18M9PGsjvZIh1qM6kaFlcgQ75F&index=7)
 
