@@ -5,7 +5,7 @@
 # Videos
 * Jenni Jepsen: ["Experiment your way through change"](https://www.youtube.com/watch?v=jPPJ-9exyvw&list=PLD66O9c18M9MN0HVWHhQcpYFSR4ciexe2&index=2)
 * Joakim Sundén: ["Agile Transformations Using the Spotify “Model”: Lessons from the Trenches"](https://www.youtube.com/watch?v=jPPJ-9exyvw&list=PLD66O9c18M9MN0HVWHhQcpYFSR4ciexe2&index=8)
-* Jutta Eckstein: ["Probe your Organization – How you can implement a Learning..."](https://www.youtube.com/watch?v=jPPJ-9exyvw&list=PLD66O9c18M9MN0HVWHhQcpYFSR4ciexe2&index=5)
+* Jutta Eckstein: ["Probe your Organization – How you can implement a Learning Organization with Bossa Nova"](https://www.youtube.com/watch?v=jPPJ-9exyvw&list=PLD66O9c18M9MN0HVWHhQcpYFSR4ciexe2&index=5)
 * Kevin Clark: ["The Road to Excellence"](https://www.youtube.com/watch?v=jPPJ-9exyvw&list=PLD66O9c18M9MN0HVWHhQcpYFSR4ciexe2&index=10)
 * Luke Hohmann: ["Innovation Games® for Portfolio Prioritization"](https://www.youtube.com/watch?v=jPPJ-9exyvw&list=PLD66O9c18M9MN0HVWHhQcpYFSR4ciexe2&index=7)
 * Malene Jacobsen: ["My Scrum is better than your Scrum!"](https://www.youtube.com/watch?v=jPPJ-9exyvw&list=PLD66O9c18M9MN0HVWHhQcpYFSR4ciexe2&index=3)
